@@ -1,0 +1,36 @@
+<odoo>
+    <data noupdate="1">
+        <record id="demo_medico_1" model="hospital.medico">
+            <field name="name">Dr. Alexandre Garcia</field>
+            <field name="numero_colegiado">6767</field>
+        </record>
+
+        <record id="demo_medico_2" model="hospital.medico">
+            <field name="name">Dra. Karly Albarran</field>
+            <field name="numero_colegiado">6969</field>
+        </record>
+
+        <record id="demo_paciente_1" model="hospital.paciente">
+            <field name="name">Andrea Mouriño</field>
+            <field name="sintomas">Dolor de cabeza por jugar Valorant</field>
+        </record>
+
+        <record id="demo_paciente_2" model="hospital.paciente">
+            <field name="name">Mydei</field>
+            <field name="sintomas">Dolor de post-parto</field>
+        </record>
+
+        <record id="demo_diagnostico_1" model="hospital.diagnostico">
+            <field name="paciente_id" ref="demo_paciente_1"/>
+            <field name="medico_id" ref="demo_medico_1"/>
+            <field name="diagnostico">Angry Issues y Migraña. Se recomienda desistalar el Valorant</field>
+        </record>
+
+        <record id="demo_diagnostico_2" model="hospital.diagnostico">
+            <field name="paciente_id" ref="demo_paciente_2"/>
+            <field name="medico_id" ref="demo_medico_2"/>
+            <field name="diagnostico">Lumbago. Descansar en cama</field>
+        </record>
+
+    </data>
+</odoo>
